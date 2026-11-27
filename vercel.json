@@ -208,10 +208,14 @@
       "source": "/articles/northlane-band-profile",
       "destination": "/northlane-band-profile.html"
     },
-    {
-      "source": "/articles/hidden-intent-band-profile",
-      "destination": "/hidden-intent-band-profile.html"
-      { "cleanUrls": true }
+ {
+  "source": "/articles/hidden-intent-band-profile",
+  "destination": "/hidden-intent-band-profile.html"
+},
+{
+  "source": "/articles/hkspk-heimkehr-review",
+  "destination": "/hkspk-heimkehr-review.html"
+}
     }
   ]
 }
