@@ -601,6 +601,36 @@ footer{background:var(--ink);border-top:1px solid var(--border);padding:42px 0 2
 @media(max-width:768px){.gd-grid{grid-template-columns:repeat(2,1fr)}.gd-card{min-height:210px}.gd-card:last-child{grid-column:1/-1}}
 @media(max-width:480px){.gd-grid{grid-template-columns:1fr}.gd-card:last-child{grid-column:auto}.genre-discover{padding:32px 16px}}
 
+
+/* ===== Announcement bar + review archive teaser (added Nov 2026) ===== */
+.oh-announce{background:linear-gradient(135deg,rgba(200,16,46,.14),rgba(8,8,14,.96) 70%);border-bottom:1px solid rgba(200,16,46,.22);padding:10px 24px}
+.oh-announce-inner{max-width:1360px;margin:0 auto;display:flex;flex-direction:column}
+.oh-ann-row{display:flex;align-items:center;gap:16px;padding:10px 0}
+.oh-ann-row+.oh-ann-row{border-top:1px solid var(--border)}
+.oh-ann-tag{flex:none;min-width:84px;text-align:center;font-family:var(--C);font-size:9px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#fff;background:var(--red);padding:5px 10px}
+.oh-ann-row--hire .oh-ann-tag{background:transparent;color:var(--red);border:1px solid var(--red)}
+.oh-ann-text{flex:1;min-width:0;font-family:var(--S);font-size:14px;line-height:1.55;color:rgba(240,236,244,.82);font-weight:300}
+.oh-ann-text strong{font-family:var(--C);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:12.5px;color:var(--w);margin-right:4px}
+.oh-ann-link{flex:none;font-family:var(--C);font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:var(--red);padding:10px 20px;transition:background .2s;white-space:nowrap}
+.oh-ann-link:hover{background:var(--red2)}
+.oh-ann-row--hire .oh-ann-link{background:transparent;color:var(--w);border:1px solid rgba(255,255,255,.18)}
+.oh-ann-row--hire .oh-ann-link:hover{border-color:var(--red);color:var(--red)}
+.oh-ann-inline{color:var(--red);text-decoration:underline;text-decoration-color:rgba(200,16,46,.4);text-underline-offset:3px;font-weight:400}
+.oh-ann-inline:hover{color:var(--red2)}
+@media(max-width:720px){.oh-announce{padding:8px 16px}.oh-ann-row{flex-direction:column;align-items:flex-start;gap:10px}.oh-ann-tag{min-width:0}}
+
+.oh-archive{background:linear-gradient(135deg,#0a0a14,#08080e 60%);border-bottom:1px solid rgba(200,16,46,.16);padding:36px 24px;position:relative}
+.oh-archive::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--red),transparent)}
+.oh-archive-inner{max-width:840px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.oh-archive-eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--C);font-size:9px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--red);align-self:flex-start}
+.oh-archive-eyebrow::before{content:'';width:18px;height:1px;background:var(--red)}
+.oh-archive-title{font-family:var(--D);font-size:clamp(26px,3.6vw,40px);letter-spacing:.02em;text-transform:uppercase;line-height:1;color:var(--w)}
+.oh-archive-title em{color:var(--red);font-style:normal}
+.oh-archive-meta{font-family:var(--C);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--g)}
+.oh-archive-excerpt{font-size:14px;line-height:1.8;color:rgba(240,236,244,.75);font-weight:300;font-style:italic;border-left:3px solid var(--red);padding:4px 0 4px 18px}
+.oh-archive-actions{display:flex;gap:10px;flex-wrap:wrap}
+.oh-archive-actions .fa-btn{text-decoration:none}
+@media(max-width:600px){.oh-archive{padding:28px 16px}}
 </style>
 
 <script type="text/javascript">
@@ -659,63 +689,32 @@ footer{background:var(--ink);border-top:1px solid var(--border);padding:42px 0 2
   </div>
 </nav>
 
-<section class="featured-album" id="creators-pick">
-  <div class="fa-inner">
-    <div class="fa-content">
-      <div class="fa-eyebrow">&#x2605; Creator&#39;s Pick &middot; From the Creator &middot; Advance Deep Dive</div>
-      <h2 class="fa-headline">&#x1F1E9;&#x1F1EA; HKSPK &mdash; <em>Heimkehr</em></h2>
-      <div class="fa-meta">
-        <div class="fa-meta-item"><div class="fa-meta-label">Released</div><div class="fa-meta-value">11 Sep 2026</div></div>
-        <div class="fa-meta-divider"></div>
-        <div class="fa-meta-item"><div class="fa-meta-label">Label</div><div class="fa-meta-value">Independent</div></div>
-        <div class="fa-meta-divider"></div>
-        <div class="fa-meta-item"><div class="fa-meta-label">Genre</div><div class="fa-meta-value">Black / Death Metal</div></div>
-        <div class="fa-meta-divider"></div>
-        <div class="fa-meta-item"><div class="fa-meta-label">Origin</div><div class="fa-meta-value">&#x1F1E9;&#x1F1EA; Frankfurt (Oder), Germany</div></div>
-        <div class="fa-meta-divider"></div>
-        <div class="fa-meta-item"><div class="fa-meta-label">Length</div><div class="fa-meta-value">25:21 &middot; 8 Tracks</div></div>
-      </div>
-      <div class="fa-review">
-        <p>I have listened to this album more times than I can count. I sat with each track, let each one breathe and followed the story from the first orchestral keys of <em>Prelude</em> through to the final, devastating notes of <em>Heimkehr</em> itself. What HKSPK have built here deserves more than a surface reading, and I am not prepared to give it anything less.</p>
+<!-- Announcement bar: 2027 plans, Froth & Fury 2027, freelance availability -->
+<div class="oh-announce" id="announcements" role="region" aria-label="OneHeavy announcements">
+  <div class="oh-announce-inner">
+    <div class="oh-ann-row oh-ann-row--news">
+      <span class="oh-ann-tag">2027</span>
+      <p class="oh-ann-text"><strong>New articles &amp; development coming in 2027.</strong> Big plans are in the making for OneHeavy &mdash; more original features, more tools, more heavy. Keep an eye on this space.</p>
+      <a class="oh-ann-link" href="https://www.frothandfuryfest.com/" target="_blank" rel="noopener noreferrer">Froth &amp; Fury 2027 &rarr;</a>
+    </div>
+    <div class="oh-ann-row oh-ann-row--hire">
+      <span class="oh-ann-tag">For Hire</span>
+      <p class="oh-ann-text"><strong>Freelance web developer &amp; website administrator.</strong> Need a site built, fixed, run or grown? OneHeavy was designed, built and is run by me from scratch &mdash; <em>the proof is right here.</em> Available for web development, site administration and related work, remote and flexible.</p>
+      <a class="oh-ann-link" href="mailto:increasinglyinquisitive@gmail.com?subject=Freelance%20web%20work%20enquiry">Hire Me &rarr;</a>
+    </div>
+  </div>
+</div>
 
-        <p><em>Prelude</em> opens proceedings with exactly the right restraint &mdash; orchestral tone keys setting a mood of quiet menace in the background, creating space for the onslaught to come. It is a brief and deliberate statement of intent. By the time <em>Torture</em> arrives it is already too late to brace yourself. Ferocious blast beats, shouting vocals that never let up for a single second &mdash; there is nothing left on the bone here, nothing to chew on. The track gets you pumped and keeps you there until the last note. It does not give you a moment to recover and does not care that you need one.</p>
-
-        <p><em>White Secretions II</em> is where the album reveals it has more colours than the opening assault might suggest. Chug, gallop, gallop &mdash; an ascending chord pattern over rhythmic drive that borders on bliss, the low gutturals sitting perfectly in the mix and complementing every move the instrumentation makes beneath them. I found myself wanting more of it the moment it ended. <em>Sonnenj&auml;ger</em> &mdash; the sun hunter &mdash; follows without missing a step, maintaining the album&#39;s momentum and keeping the trend in high spirits. Deep tremolo riffing doing what only deep tremolo riffing can do &mdash; the kind of guitar work I genuinely never tire of, coating the track in the icy atmospheric colour the first half of this record wears so well. <em>Kill the Weak</em> then throws something unexpected into the mix: a genuine punk energy that rolls straight into smooth double kick transitions without losing the thread for even a moment. I was not prepared for it. I was very impressed when it came. The album&#39;s more violent first half closes here, and it closes with force.</p>
-
-        <p>Then the record turns inward. <em>Rot in Despair</em> opens on clean tone &mdash; a deliberate, unhurried shift in mood &mdash; before the deep guttural delivery arrives, smooth and controlled and all the more devastating for its restraint. The vocal tone throughout this track is outstanding, and what builds beneath it leads into one of the finest outros I have heard in a very long time. It is that rare moment on a record where everything the band set out to do crystallises into a single passage that justifies the entire journey to reach it. Well done, lads. <em>Rain in the Face</em> carries that weight forward with layered, harmonised guitar parts that deeply impressed me &mdash; uniquely so. The casual strum that accompanies the song&#39;s broader themes feels considered rather than accidental. The outro &mdash; a howling, screamed delivery moving into spoken word, the rasp sitting beautifully over a clean tone close &mdash; is wonderful. Delivered with genuine conviction, yet again.</p>
-
-        <p>Then <em>Heimkehr</em> itself. The title track. The homecoming that was never going to offer closure. I want to borrow the band&#39;s own words here, because they say it better than I can:</p>
-
-        <blockquote class="fa-quote">
-          <p class="fa-quote-en">&ldquo;A melody rang out &mdash; of unfathomable sound.&rdquo;</p>
-          <p class="fa-quote-de"><em>Eine Melodie erklang &mdash; von unergr&uuml;ndlichem Klang.</em></p>
-        </blockquote>
-
-        <p>Yes. That is this album. That is exactly what this album is. I am fortunate enough to have a physical reaction to music &mdash; the kind that produces goosebumps when something lands exactly as it should. The way HKSPK have composed this final track gave me that reaction. I felt it. Chills. I am grateful to Jim and the rest of HKSPK for reaching out to OneHeavy and trusting me with this work of art ahead of its release. I hope this review does it justice. I genuinely hope I have the honour of reviewing the next one.</p>
-
-        <p class="fa-signoff">Your metal brethren in Adelaide &mdash; Josef Den Dunnen, OneHeavy.</p>
-      </div>
-      <div class="fa-byline"><strong>Track-by-Track Advance Review by</strong> &middot; Josef Den Dunnen, OneHeavy Creator</div>
-      <div class="fa-ratings">
-        <div class="fa-rating">
-          <div class="fa-rating-source">No Clean Singing</div>
-          <div class="fa-rating-score">Full Premiere 10 Sep</div>
-        </div>
-        <div class="fa-rating">
-          <div class="fa-rating-source">Legacy Magazine (DE)</div>
-          <div class="fa-rating-score">2-Page Feature</div>
-        </div>
-        <div class="fa-rating">
-          <div class="fa-rating-source">Spotify (28 days)</div>
-          <div class="fa-rating-score">11,537 Listeners</div>
-        </div>
-      </div>
-      <div class="fa-actions">
-        <a href="https://hkspk.bandcamp.com" target="_blank" rel="noopener noreferrer" class="fa-btn fa-btn-primary">&#x266B; Listen &amp; Pre-Order on Bandcamp &rarr;</a>
-        <a href="mailto:info@hkspk.de" class="fa-btn fa-btn-secondary">&#x2709; Contact HKSPK</a>
-      </div>
-      <p style="font-family:var(--C);font-size:9px;color:var(--g);letter-spacing:.08em;font-style:italic;margin-top:-4px">&#x2665; Independent release &mdash; only 50 physical CDs. Support HKSPK directly via Bandcamp.</p>
-      <p class="fa-source">Band facts sourced from RAMzine On The Radar (June 2026), Toxic Metal Zine, Heavymetal.no and direct correspondence with Jim Kalubba (August 2026). Spotify data per band press materials. Review and editorial commentary &copy; 2026 OneHeavy.</p>
+<!-- Review archive teaser (full review lives at /articles/hkspk-heimkehr-review) -->
+<section class="oh-archive" id="review-archive">
+  <div class="oh-archive-inner">
+    <div class="oh-archive-eyebrow">&#x1F5C4; Review Archive &middot; Advance Deep Dive</div>
+    <h2 class="oh-archive-title">&#x1F1E9;&#x1F1EA; HKSPK &mdash; <em>Heimkehr</em></h2>
+    <div class="oh-archive-meta">Released 11 Sep 2026 &middot; Black / Death Metal &middot; Frankfurt (Oder), Germany &middot; 8 Tracks</div>
+    <p class="oh-archive-excerpt">&ldquo;The way HKSPK have composed this final track gave me that reaction. I felt it. Chills.&rdquo; &mdash; Josef Den Dunnen, OneHeavy</p>
+    <div class="oh-archive-actions">
+      <a href="/articles/hkspk-heimkehr-review" class="fa-btn fa-btn-primary">Read the Full Review &rarr;</a>
+      <a href="https://hkspk.bandcamp.com" target="_blank" rel="noopener noreferrer" class="fa-btn fa-btn-secondary">&#x266B; HKSPK on Bandcamp</a>
     </div>
   </div>
 </section>
