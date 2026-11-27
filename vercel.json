@@ -211,6 +211,7 @@
     {
       "source": "/articles/hidden-intent-band-profile",
       "destination": "/hidden-intent-band-profile.html"
+      { "cleanUrls": true }
     }
   ]
 }
